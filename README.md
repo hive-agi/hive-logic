@@ -1,3 +1,5 @@
+<img src="doc/art/logic-banner.png" width="100%" alt="hive-logic: a bee at the centre of a search tree whose lit branches reach a solution">
+
 # hive-logic
 
 Datalog reasoning, rules as data, and a monotone fixpoint that computes the
