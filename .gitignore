@@ -1,0 +1,35 @@
+# Clojure/Java
+target/
+classes/
+*.jar
+*.class
+.lein-*
+.nrepl-port
+.cpcache/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.calva/
+.clj-kondo/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+/data/
+*.db
+*.lmdb
+
+# Editor backups
+*~
+\#*\#
+.#*
+.clj-kondo/
+.lsp/
+*.elc
+
+# Machine-local dev overrides (unpublished siblings)
+local.deps.edn

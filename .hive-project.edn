@@ -1,0 +1,6 @@
+{:project-id "hive-logic"
+ :parent "hive"
+ :description "Datalog reasoning: rules as data evaluated by core.logic, a monotone fixpoint that computes the provenance of every derived fact, and late-bound Datascript/Datalevin/Datahike stores."
+ :language :clojure
+ :tags ["datalog" "reasoning" "materialized-views" "provenance"]
+ :carto {:source-roots ["src" "test"]}}
