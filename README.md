@@ -2,6 +2,15 @@
 
 # hive-logic
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-logic.svg)](https://clojars.org/io.github.hive-agi/hive-logic)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-logic)](https://cljdoc.org/d/io.github.hive-agi/hive-logic/CURRENT)
+[![CI](https://github.com/hive-agi/hive-logic/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-logic/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 Datalog reasoning, rules as data, and a monotone fixpoint that computes the
 provenance of everything it derives.
 
